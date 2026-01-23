@@ -26,7 +26,7 @@ public Disneytrip(String name, String d, int di  , boolean fp, int t){
     
 }
 
-    public String getName(){
+    public String getTravelerName(){
     return travelerName;
     }
 
@@ -50,6 +50,43 @@ public Disneytrip(String name, String d, int di  , boolean fp, int t){
         return tickets;
     }
 
-    
+
+    public void setTravelerName(String newTravelerName) {
+        this.travelerName = newTravelerName;
+    }
+    public void setDestination(String newDestination) {
+        this.destination = newDestination;
+    }
+    public void setDurationInDays(int newDurationInDays){
+        this.durationInDays = newDurationInDays;
+    }
+    public void setIsFastPass(boolean newIsFastPass){
+            this.isFastpass = newIsFastPass;
+    }
+    public void setTickets(int newTickets){
+            this.tickets = newTickets;
+    }
+
+
+    public String toString() {
+  String itinerary = "-----------------------------------------\n" +
+                     "        Disney Itinerary         \n" +
+                     "-----------------------------------------\n" +
+                     "GUEST NAME:    " + travelerName + "\n" +
+                     "DESTINATION:   " + destination + "\n" +
+                     "STAY DURATION: " + durationInDays + " Nights\n" +
+                     "FAST PASS: " + isFastpass + "  \n" +
+                     "-----------------------------------------\n" +
+                     "TOTAL COST:  $" + totalCost + ".00\n" +
+                     "-----------------------------------------\n" +
+                     "  Thank you for booking with Disney! \n";
+  return itinerary;  
+}
+
+
+
+    public void setTotalCost(){
+        this.totalCost = processFee * this.durationInDays;
+    }
 
 }//dont delete
