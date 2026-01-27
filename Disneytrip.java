@@ -86,7 +86,7 @@ public Disneytrip(String name, String d, int di  , boolean fp, int t){
 
 
     public void setTotalCost(){
-        this.totalCost = processFee * this.durationInDays;
+        this.totalCost = processFee * this.durationInDays; 
     }
 
 }//dont delete
